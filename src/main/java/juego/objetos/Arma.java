@@ -2,6 +2,9 @@ package juego.objetos;
 
 import juego.modelo.Personaje;
 
+/**
+ * Arma con daño base. Usarla la equipa y su daño se suma al ataque del personaje.
+ */
 public class Arma extends Objeto {
     private final int danoBase;
 

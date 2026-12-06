@@ -1,5 +1,16 @@
 package juego.combate;
 
+/**
+ * Registro inmutable de un ataque: ronda, atacante, objetivo y daño.
+ * <p>
+ * Guarda nombres y no objetos, para que el registro no cambie aunque los combatientes
+ * sigan recibiendo daño.
+ *
+ * @param ronda    número de ronda (1 o más)
+ * @param atacante nombre de quien atacó
+ * @param objetivo nombre de quien recibió el ataque
+ * @param dano     daño causado
+ */
 public record RegistroCombate(int ronda, String atacante, String objetivo, int dano) {
 
     public RegistroCombate {

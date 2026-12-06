@@ -1,5 +1,8 @@
 package juego.modelo;
 
+/**
+ * Orco: ataque = fuerza + nivel.
+ */
 public class Orco extends Enemigo {
     private final int fuerza;
 

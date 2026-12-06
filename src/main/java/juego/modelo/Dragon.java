@@ -1,5 +1,8 @@
 package juego.modelo;
 
+/**
+ * Dragón: ataque = 2 × poderFuego + 3 × nivel. Causa más daño que un Orco.
+ */
 public class Dragon extends Enemigo {
     private final int poderFuego;
 

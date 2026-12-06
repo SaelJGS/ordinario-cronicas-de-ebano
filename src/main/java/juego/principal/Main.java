@@ -16,8 +16,16 @@ import juego.objetos.Arma;
 import juego.objetos.Pocion;
 import juego.objetos.Suelo;
 
+/**
+ * Demostración de Crónicas de Ébano (R7).
+ */
 public class Main {
 
+    /**
+     * Ejecuta el escenario completo: inventarios, equipo, mazmorra, combate e historial.
+     *
+     * @param args no se usan
+     */
     public static void main(String[] args) {
         titulo("1. Personajes, objetos e inventarios");
         Suelo suelo = new Suelo();

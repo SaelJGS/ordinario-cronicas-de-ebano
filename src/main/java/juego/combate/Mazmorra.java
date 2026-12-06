@@ -8,6 +8,13 @@ import juego.modelo.Combatiente;
 import juego.modelo.Enemigo;
 import juego.modelo.Personaje;
 
+/**
+ * Mazmorra donde un equipo pelea contra enemigos por rondas (R5).
+ * <p>
+ * En cada ronda, primero cada personaje vivo ataca al primer enemigo vivo y después cada
+ * enemigo vivo ataca al primer personaje vivo. Cada ataque queda en el historial.
+ * Al terminar, el equipo se disuelve.
+ */
 public class Mazmorra {
     private final String nombre;
     private final Equipo equipo;
@@ -15,6 +22,12 @@ public class Mazmorra {
     private final List<RegistroCombate> historial = new ArrayList<>();
     private int ronda = 0;
 
+    /**
+     * @param nombre   nombre de la mazmorra
+     * @param equipo   equipo con al menos un personaje
+     * @param enemigos al menos un enemigo
+     * @throws IllegalArgumentException si algún dato es inválido
+     */
     public Mazmorra(String nombre, Equipo equipo, List<Enemigo> enemigos) {
         if (nombre == null || nombre.isBlank()) {
             throw new IllegalArgumentException("El nombre de la mazmorra no puede estar vacío");
@@ -30,6 +43,11 @@ public class Mazmorra {
         this.enemigos = new ArrayList<>(enemigos);
     }
 
+    /**
+     * Ejecuta una sola ronda, para poder usar pociones entre rondas.
+     *
+     * @throws IllegalStateException si la mazmorra ya terminó
+     */
     public void ejecutarRonda() {
         if (estaTerminada()) {
             throw new IllegalStateException("La mazmorra " + nombre + " ya terminó");
@@ -61,10 +79,16 @@ public class Mazmorra {
         }
     }
 
+    /**
+     * @return {@code true} si ya no quedan personajes vivos o enemigos vivos
+     */
     public boolean estaTerminada() {
         return !equipo.hayVivos() || primerEnemigoVivo() == null;
     }
 
+    /**
+     * @return el historial como lista de solo lectura
+     */
     public List<RegistroCombate> getHistorial() {
         return Collections.unmodifiableList(historial);
     }

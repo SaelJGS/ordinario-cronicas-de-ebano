@@ -6,6 +6,11 @@ import java.util.List;
 
 import juego.modelo.Personaje;
 
+/**
+ * Equipo de hasta {@value #MAX_MIEMBROS} personajes.
+ * <p>
+ * Relación con Personaje: <b>agregación</b>; al disolverse, los personajes siguen existiendo.
+ */
 public class Equipo {
     public static final int MAX_MIEMBROS = 3;
 
@@ -19,6 +24,12 @@ public class Equipo {
         this.nombre = nombre;
     }
 
+    /**
+     * Agrega un personaje. Si estaba en otro equipo, primero sale de ese (cambio de equipo).
+     *
+     * @param personaje personaje a agregar
+     * @throws IllegalStateException si el equipo ya está lleno
+     */
     public void agregar(Personaje personaje) {
         if (personaje == null) {
             throw new IllegalArgumentException("El personaje no puede ser nulo");
@@ -44,6 +55,9 @@ public class Equipo {
         }
     }
 
+    /**
+     * Deja a todos los miembros sin equipo. Los personajes no se eliminan.
+     */
     public void disolver() {
         for (Personaje personaje : miembros) {
             personaje.setEquipo(null);
@@ -64,6 +78,9 @@ public class Equipo {
         return nombre;
     }
 
+    /**
+     * @return los miembros como lista de solo lectura
+     */
     public List<Personaje> getMiembros() {
         return Collections.unmodifiableList(miembros);
     }

@@ -2,6 +2,9 @@ package juego.objetos;
 
 import juego.modelo.Personaje;
 
+/**
+ * Poción que restaura vida sin pasar de la vida máxima y se consume al usarla.
+ */
 public class Pocion extends Objeto {
     private final int vidaRestaurada;
 

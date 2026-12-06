@@ -2,6 +2,10 @@ package juego.objetos;
 
 import juego.modelo.Personaje;
 
+/**
+ * Objeto que un personaje puede cargar en su inventario.
+ * Es abstracto porque cada tipo se usa distinto.
+ */
 public abstract class Objeto {
     private final String nombre;
     private final double peso;
@@ -17,6 +21,11 @@ public abstract class Objeto {
         this.peso = peso;
     }
 
+    /**
+     * Efecto del objeto sobre quien lo usa. Cada subtipo lo implementa.
+     *
+     * @param personaje personaje que usa el objeto
+     */
     public abstract void usar(Personaje personaje);
 
     public String getNombre() {

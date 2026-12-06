@@ -2,6 +2,9 @@ package juego.modelo;
 
 import juego.objetos.Suelo;
 
+/**
+ * Guerrero: su ataque depende de su fuerza. Ataque = fuerza + 2 × nivel.
+ */
 public class Guerrero extends Personaje {
     private final int fuerza;
 

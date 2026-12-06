@@ -2,6 +2,10 @@ package juego.modelo;
 
 import juego.objetos.Suelo;
 
+/**
+ * Arquero: cada ataque gasta una flecha. Ataque = punteria + nivel.
+ * Sin flechas, su ataque es 0.
+ */
 public class Arquero extends Personaje {
     private final int punteria;
     private int flechas;

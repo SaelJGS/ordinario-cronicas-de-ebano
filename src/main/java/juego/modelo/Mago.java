@@ -2,6 +2,10 @@ package juego.modelo;
 
 import juego.objetos.Suelo;
 
+/**
+ * Mago: lanza hechizos gastando {@value #COSTO_HECHIZO} de maná.
+ * Ataque = 2 × poderMagico + nivel. Sin maná suficiente, su ataque es 0.
+ */
 public class Mago extends Personaje {
     public static final int COSTO_HECHIZO = 10;
 
