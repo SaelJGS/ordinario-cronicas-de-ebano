@@ -1,5 +1,6 @@
 package juego.modelo;
 
+import juego.combate.Equipo;
 import juego.objetos.Arma;
 import juego.objetos.Inventario;
 import juego.objetos.Objeto;
@@ -7,6 +8,7 @@ import juego.objetos.Suelo;
 
 public abstract class Personaje extends Combatiente {
     private Inventario inventario;
+    private Equipo equipo;
     private Arma armaEquipada;
     private final Suelo suelo;
 
@@ -59,5 +61,13 @@ public abstract class Personaje extends Combatiente {
 
     public Arma getArmaEquipada() {
         return armaEquipada;
+    }
+
+    public Equipo getEquipo() {
+        return equipo;
+    }
+
+    public void setEquipo(Equipo equipo) {
+        this.equipo = equipo;
     }
 }
