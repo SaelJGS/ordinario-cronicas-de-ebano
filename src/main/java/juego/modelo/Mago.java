@@ -1,13 +1,16 @@
 package juego.modelo;
 
+import juego.objetos.Suelo;
+
 public class Mago extends Personaje {
     public static final int COSTO_HECHIZO = 10;
 
     private final int poderMagico;
     private int mana;
 
-    public Mago(String nombre, int vidaMaxima, int nivel, int poderMagico, int mana) {
-        super(nombre, vidaMaxima, nivel);
+    public Mago(String nombre, int vidaMaxima, int nivel, double capacidadInventario, Suelo suelo,
+            int poderMagico, int mana) {
+        super(nombre, vidaMaxima, nivel, capacidadInventario, suelo);
         if (poderMagico < 0 || mana < 0) {
             throw new IllegalArgumentException("El poder mágico y el maná no pueden ser negativos");
         }
