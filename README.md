@@ -12,7 +12,7 @@ Resolución completa del examen ordinario: análisis, diagrama de clases UML y p
 | [Sección I. Análisis](doc/seccion-1-analisis.md) | Clasificación de términos, jerarquía entre Personaje y Enemigo, y ambigüedades del enunciado |
 | [Sección II. Diagrama UML](doc/seccion-2-diagrama.md) | Diagrama de clases ([imagen](doc/uml/diagrama_clases.png) · [draw.io](doc/uml/diagrama_clases.drawio)) y justificación de relaciones |
 | [Sección III. Código](src/main/java/juego) | Programa en Java 17 con Maven y pruebas JUnit 5 |
-| Video explicativo |  |
+| [Video explicativo](https://drive.google.com/file/d/1fOrG4QTSgX-3hBWHgNk0gO5nVOSbpEJd/view?usp=sharing) | Explicación paso a paso de la solución y de los conceptos de POO aplicados |
 
 bién se puede abrir en IntelliJ como proyecto Maven y ejecutar `Main.java` o las pruebas de `src/test/java`.
 
